@@ -23,3 +23,15 @@
 - `/src/sql` - сюда вложите SQL-запрос формирования таблиц в `STAGING`- и `DWH`-слоях, а также скрипт подготовки данных для итоговой витрины.
 - `/src/py` - если источником вы выберете Kafka, то в этой папке разместите код запуска генерации и чтения данных в топик.
 - `/src/img` - здесь разместите скриншот реализованного над витриной дашборда.
+
+### Решение
+Вариант 2: ежедневный ETL из PostgreSQL в Greenplum через Airflow.
+
+- `/src/dags/1_data_import.py` — загрузка `public.transactions` и `public.currencies` в staging.
+- `/src/dags/2_datamart_update.py` — ежедневное обновление витрины.
+- `/src/dags/0_init_dwh.py` — создание схем и таблиц.
+- `/src/dags/common.py` — общие функции чтения SQL и загрузки в Greenplum.
+- `/src/sql` — DDL staging/DWH и расчёт витрины.
+- `/src/img` — скриншоты дашборда Metabase.
+
+Итоговая витрина: `student__dwh.global_metrics`.
