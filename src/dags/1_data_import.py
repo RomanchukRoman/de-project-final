@@ -57,7 +57,7 @@ with DAG(
     default_args=DEFAULT_ARGS,
     description="Daily incremental load from PostgreSQL to Greenplum staging",
     start_date=datetime(2022, 10, 1),
-    end_date=datetime(2022, 11, 1),
+    end_date=datetime(2022, 10, 31),
     schedule_interval="@daily",
     catchup=True,
     max_active_runs=1,
