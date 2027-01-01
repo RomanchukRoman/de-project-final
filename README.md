@@ -35,6 +35,14 @@
 
 ![Дашборд Global Metrics](src/img/dashboard-full.png)
 
+Сумма переводов по дням:
+
+![Сумма переводов по дням](src/img/02-amount-by-day.png)
+
 Фильтр по валюте:
 
 ![Фильтр по валюте 420](src/img/07-filter-currency-420.png)
+
+Фильтр по дате:
+
+![Фильтр по дате](src/img/09-filter-date-2022-10-01.png)
